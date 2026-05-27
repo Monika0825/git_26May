@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Monika's Boutique – Elegance in Every Stitch. Discover premium sarees, designer dresses, kurtis, handbags and jewelry." />
+  <meta name="keywords" content="boutique, fashion, sarees, designer dresses, kurtis, handbags, jewelry, women's fashion" />
+  <title>Monika's Boutique | Elegance in Every Stitch</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <span class="loader-script">Monika's</span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-script">Monika's</span>
+        <span class="logo-sub">BOUTIQUE</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#arrivals">New Arrivals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark mode toggle -->
+        <button class="icon-btn" id="darkToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="darkIcon"></i>
+        </button>
+        <!-- Cart -->
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80" alt="Fashion Banner" loading="eager" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content reveal">
+      <p class="hero-pre">Welcome to</p>
+      <h1 class="hero-title">Monika's Boutique</h1>
+      <p class="hero-tagline">Elegance in Every Stitch</p>
+      <a href="#collections" class="btn btn-gold">Shop Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>New Arrivals</span><span class="dot">✦</span>
+      <span>Designer Sarees</span><span class="dot">✦</span>
+      <span>Exclusive Kurtis</span><span class="dot">✦</span>
+      <span>Luxury Handbags</span><span class="dot">✦</span>
+      <span>Handcrafted Jewelry</span><span class="dot">✦</span>
+      <span>New Arrivals</span><span class="dot">✦</span>
+      <span>Designer Sarees</span><span class="dot">✦</span>
+      <span>Exclusive Kurtis</span><span class="dot">✦</span>
+      <span>Luxury Handbags</span><span class="dot">✦</span>
+      <span>Handcrafted Jewelry</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== FEATURED COLLECTIONS ========== -->
+  <section id="collections" class="section collections-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-pre">Curated for You</p>
+        <h2 class="section-title">Featured Collections</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="collections-grid">
+        <!-- Sarees -->
+        <div class="collection-card reveal" data-delay="0">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80" alt="Sarees" loading="lazy" />
+            <div class="card-overlay">
+              <a href="#arrivals" class="btn btn-white-outline">View Collection</a>
+            </div>
+          </div>
+          <div class="card-label">
+            <h3>Sarees</h3>
+            <p>Timeless Drapes</p>
+          </div>
+        </div>
+
+        <!-- Designer Dresses -->
+        <div class="collection-card reveal" data-delay="100">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80" alt="Designer Dresses" loading="lazy" />
+            <div class="card-overlay">
+              <a href="#arrivals" class="btn btn-white-outline">View Collection</a>
+            </div>
+          </div>
+          <div class="card-label">
+            <h3>Designer Dresses</h3>
+            <p>Modern Silhouettes</p>
+          </div>
+        </div>
+
+        <!-- Kurtis -->
+        <div class="collection-card reveal" data-delay="200">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600&q=80" alt="Kurtis" loading="lazy" />
+            <div class="card-overlay">
+              <a href="#arrivals" class="btn btn-white-outline">View Collection</a>
+            </div>
+          </div>
+          <div class="card-label">
+            <h3>Kurtis</h3>
+            <p>Everyday Chic</p>
+          </div>
+        </div>
+
+        <!-- Handbags -->
+        <div class="collection-card reveal" data-delay="300">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Handbags" loading="lazy" />
+            <div class="card-overlay">
+              <a href="#arrivals" class="btn btn-white-outline">View Collection</a>
+            </div>
+          </div>
+          <div class="card-label">
+            <h3>Handbags</h3>
+            <p>Carry in Style</p>
+          </div>
+        </div>
+
+        <!-- Jewelry -->
+        <div class="collection-card reveal" data-delay="400">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80" alt="Jewelry" loading="lazy" />
+            <div class="card-overlay">
+              <a href="#arrivals" class="btn btn-white-outline">View Collection</a>
+            </div>
+          </div>
+          <div class="card-label">
+            <h3>Jewelry</h3>
+            <p>Gleam & Grace</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEW ARRIVALS ========== -->
+  <section id="arrivals" class="section arrivals-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-pre">Just In</p>
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- JS renders products -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section about-section">
+    <div class="container about-container">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=700&q=80" alt="Boutique Interior" loading="lazy" />
+        <div class="about-image-badge">Est. 2015</div>
+      </div>
+      <div class="about-content reveal" data-delay="150">
+        <p class="section-pre">Our Story</p>
+        <h2 class="section-title">Crafted with Passion,<br/>Worn with Pride</h2>
+        <div class="gold-divider" style="margin:1.4rem 0"></div>
+        <p class="about-text">
+          Monika's Boutique was born from a deep love of Indian craftsmanship and contemporary elegance. 
+          Founded in 2015, we believe every woman deserves to feel extraordinary — whether she's attending 
+          a grand celebration or simply stepping out in style.
+        </p>
+        <p class="about-text">
+          Each piece in our collection is hand-selected from artisans across India, 
+          blending heritage weaves with modern sensibilities. From the finest Banarasi silks to 
+          hand-embroidered lehengas, our boutique is a sanctuary of curated fashion.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span>500+</span><p>Designs</p></div>
+          <div class="stat"><span>10K+</span><p>Happy Clients</p></div>
+          <div class="stat"><span>9+</span><p>Years</p></div>
+        </div>
+        <a href="#contact" class="btn btn-gold">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-pre">Kind Words</p>
+        <h2 class="section-title">Client Love</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="testimonials-carousel reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- JS renders -->
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="section gallery-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-pre">Visual Diary</p>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&q=80" alt="Gallery 1" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1602810319428-019690571b5b?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1602810319428-019690571b5b?w=600&q=80" alt="Gallery 2" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item gallery-item--tall" data-src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80" alt="Gallery 3" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600&q=80" alt="Gallery 4" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80" alt="Gallery 5" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item gallery-item--wide" data-src="https://images.unsplash.com/photo-1537832816519-689ad163239b?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1537832816519-689ad163239b?w=600&q=80" alt="Gallery 6" loading="lazy" />
+          <div class="gallery-hover"><i class="fas fa-expand"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+    <div class="lightbox-img-wrap">
+      <img src="" alt="Gallery" id="lightboxImg" />
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-container">
+      <!-- Info -->
+      <div class="contact-info reveal">
+        <p class="section-pre">Say Hello</p>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="gold-divider" style="margin:1.4rem 0"></div>
+
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <strong>Visit Us</strong>
+            <p>12 Rose Garden Lane, Nellore,<br/>Andhra Pradesh – 524001</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <strong>Call Us</strong>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>Email Us</strong>
+            <p>hello@monikasboutique.in</p>
+          </div>
+        </div>
+
+        <!-- Maps placeholder -->
+        <div class="map-placeholder">
+          <img src="https://maps.googleapis.com/maps/api/staticmap?center=Nellore,Andhra+Pradesh&zoom=14&size=400x200&maptype=roadmap&key=YOUR_API_KEY" 
+               onerror="this.onerror=null;this.src='https://placehold.co/400x200/f5e6d3/c9a96e?text=Map+Placeholder'"
+               alt="Map" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrap reveal" data-delay="150">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="fname" name="fname" placeholder=" " required />
+              <label for="fname">Your Name</label>
+              <span class="form-error" id="fnameErr"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="femail" name="femail" placeholder=" " required />
+              <label for="femail">Email Address</label>
+              <span class="form-error" id="femailErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="fsubject" name="fsubject" placeholder=" " required />
+            <label for="fsubject">Subject</label>
+            <span class="form-error" id="fsubjectErr"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="fmessage" name="fmessage" rows="5" placeholder=" " required></textarea>
+            <label for="fmessage">Your Message</label>
+            <span class="form-error" id="fmessageErr"></span>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p class="form-success" id="formSuccess"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="logo-script">Monika's</span>
+          <span class="logo-sub" style="color:var(--gold-light);">BOUTIQUE</span>
+          <p>Elegance in every stitch. Crafted with love for the modern Indian woman.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#arrivals">New Arrivals</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#">Sarees</a></li>
+            <li><a href="#">Designer Dresses</a></li>
+            <li><a href="#">Kurtis</a></li>
+            <li><a href="#">Handbags</a></li>
+            <li><a href="#">Jewelry</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h4>Stay in Style</h4>
+          <p>Subscribe for exclusive offers and new arrivals.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+          <p class="newsletter-msg" id="newsletterMsg"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Monika's Boutique. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--gold);"></i></p>
+    </div>
+  </footer>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Shopping Bag <span id="cartItemCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty"><i class="fas fa-shopping-bag"></i><p>Your bag is empty</p></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-gold btn-full">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ========== FLOATING BUTTONS ========== -->
+  <!-- WhatsApp -->
+  <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
